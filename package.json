@@ -1,0 +1,73 @@
+{
+  "name": "@shipitandpray/pretext-blocks",
+  "version": "0.1.0",
+  "description": "Virtualize your block editor. 10K blocks, 60fps. Works with BlockNote, Tiptap, ProseMirror.",
+  "author": "ShipItAndPray",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "bench": "vitest bench",
+    "demo:dev": "vite demo",
+    "demo:build": "vite build demo",
+    "lint": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "@chenglou/pretext": ">=0.1.0",
+    "react": ">=17.0.0"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": false
+    },
+    "@chenglou/pretext": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@testing-library/react": "^15.0.0",
+    "@types/react": "^18.3.0",
+    "jsdom": "^29.0.1",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.4.0",
+    "vite": "^5.4.0",
+    "vitest": "^1.6.0"
+  },
+  "keywords": [
+    "block-editor",
+    "virtualization",
+    "notion",
+    "blocknote",
+    "tiptap",
+    "prosemirror",
+    "pretext",
+    "performance",
+    "react"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ShipItAndPray/pretext-blocks"
+  },
+  "homepage": "https://github.com/ShipItAndPray/pretext-blocks#readme",
+  "bugs": {
+    "url": "https://github.com/ShipItAndPray/pretext-blocks/issues"
+  }
+}
