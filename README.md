@@ -1,5 +1,9 @@
 # @shipitandpray/pretext-blocks
 
+[![Live Demo](https://img.shields.io/badge/demo-live-brightgreen)](https://shipitandpray.github.io/pretext-blocks/) [![GitHub](https://img.shields.io/github/stars/ShipItAndPray/pretext-blocks?style=social)](https://github.com/ShipItAndPray/pretext-blocks)
+
+> **[View Live Demo](https://shipitandpray.github.io/pretext-blocks/)**
+
 Virtualize your block editor. 10K blocks, 60fps. Works with BlockNote, Tiptap, ProseMirror.
 
 Block-based editors render every block in the DOM. At 500+ blocks they lag. At 2000+ they are unusable. **pretext-blocks** is the first open-source block editor virtualizer -- it only renders the blocks you can see.
